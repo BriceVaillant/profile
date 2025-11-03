@@ -4,11 +4,24 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  --color: #EDF7F6;
+}
+:root {
+  --dark: #282840;
+  --light: #635C51;
+  --darker: #181826;
+  --white: #F3EFE0;
+  --lighter: #46466e;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
   text-align: center;
-  background-color: rgb(201, 201, 201);
+  background-color: var(--darker);
   font-family: Arial, Helvetica, sans-serif;
   font-size: 1.5em;
   line-height: 2em;
@@ -21,7 +34,8 @@ img {
   border-radius: 50%;
 }
 div {
-  background-color: rgb(194, 194, 194);
+  background-color: var(--dark);
+  color: var(--white);
   width: 80%;
   margin: 20px auto;
   padding: 30px;
@@ -31,32 +45,47 @@ div {
 .main-content {
   height: 80%;
   min-height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
 }
 .side-content {
   height: 20%;
   min-height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
 }
 .blue-btn {
   text-decoration: none;
-  background-color: aquamarine;
+  background-color: var(--white);
+  color: var(--darker);
   margin : 30px;
   padding: 10px;
+  border-radius: 20px;
 } :hover {
-  background-color: aqua;
+  background-color: var(--lighter);
 }
 
 ul {
   width: 100%;
-}
-li {
-  display: inline-block;
-  margin: 10px 20px;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 40px;
+  margin-top: 30px;
 }
 .socials-btn {
   text-decoration: none;
-  background-color: white;
+  color: var(--darker);
   border-radius: 50%;
   font-size: 2em;
 } :hover {
-  background-color: red;
+  background-color: var(--lighter);
 }
