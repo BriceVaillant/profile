@@ -25,8 +25,10 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 1.5em;
   line-height: 2em;
-  height: 100vh;
-  padding: 10vh 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
 }
 img {
   height: 150px;
@@ -37,6 +39,7 @@ div {
   background-color: var(--dark);
   color: var(--white);
   width: 80%;
+  max-width: 600px;
   margin: 20px auto;
   padding: 30px;
   box-shadow: 3.3px 6.6px 6.6px hsl(0deg 0% 0% / 0.40);
@@ -44,7 +47,7 @@ div {
 }
 .main-content {
   height: 80%;
-  min-height: 350px;
+  min-height: 450px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -67,8 +70,11 @@ div {
   margin : 30px;
   padding: 10px;
   border-radius: 20px;
-} :hover {
+  transition: transform 1s;
+}
+.blue-btn:hover {
   background-color: var(--lighter);
+  transform: scale(1.1);
 }
 
 ul {
@@ -86,6 +92,9 @@ ul {
   color: var(--darker);
   border-radius: 50%;
   font-size: 2em;
-} :hover {
-  background-color: var(--lighter);
+  transition: transform 1s;
+}
+.socials-btn:hover {
+  transform: scale(1.2);
+
 }
